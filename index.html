@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e2e8f0">
+  <meta name="description" content="مكتبة مهارات اطلس AI المجانية: مهارات جاهزة لانتاج فيديوهات 16:9 وشورتس 9:16 بالعربي بدون تشكيل ومزامنة مع الصوت، مع شروحات وخطوات تثبيت سهلة.">
+  <meta property="og:title" content="اطلس AI | مكتبة المهارات المجانية">
+  <meta property="og:description" content="حمل مهارات اطلس AI المجانية لانتاج فيديوهات احترافية بضغطة زر — يدعم Antigravity و Claude Code.">
+  <meta property="og:url" content="https://hgj20855-max.github.io/atlas-ai/">
+  <meta property="og:image" content="https://hgj20855-max.github.io/atlas-ai/assets/og-banner.jpg">
+  <meta property="og:type" content="website">
+  <title>اطلس AI | مكتبة المهارات المجانية</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;600;700&family=Lalezar&family=Readex+Pro:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="skills-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main" data-i18n="skip">انتقل للمحتوى</a>
+
+  <header class="pegbar">
+    <div class="shell pegbar-in">
+      <a class="brand-link" href="#top" aria-label="Atlas AI">
+        <img class="brand-logo" src="assets/logo-a.png" width="40" height="40" alt="شعار اطلس AI">
+        <span class="wordmark" dir="ltr">ATLAS<span class="wm-ai">AI</span></span>
+      </a>
+
+      <nav class="nav-pill" aria-label="القائمة الرئيسية" data-i18n-label="navLabel">
+        <a href="#features" data-i18n="navFeatures">المميزات</a>
+        <a href="#skills" data-i18n="navSkills">المهارات</a>
+        <a href="#tutorials" data-i18n="navTutorials">الشروحات</a>
+        <a href="#install" data-i18n="navInstall">التثبيت</a>
+      </nav>
+
+      <div class="pegbar-actions">
+        <a class="tab-btn hide-sm" data-social="youtube" href="https://www.youtube.com/@AtlasAI_AR" target="_blank" rel="noopener" data-i18n="navYoutube">يوتيوب</a>
+        <button id="theme-toggle" class="tab-btn tab-icon" type="button" aria-label="تبديل الثيم"></button>
+        <button id="lang-toggle" class="tab-btn" type="button" lang="en">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- HERO -->
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span data-i18n="heroEyebrow">مكتبة مجانية 100% ومفتوحة للجميع</span>
+        </div>
+        <h1 id="hero-title" data-i18n="heroTitle">اصنع فيديوهات<br><span class="hl">بمهارات ذكية</span></h1>
+        <p class="hero-sub" data-i18n="heroSub">كل مهارات اطلس AI الخاصة في مكان واحد: حملها مجانا، ركبها على Antigravity او Claude Code، وابدا انتج فيديوهات 60 فريم بدون مونتاج معقد.</p>
+        <div class="hero-actions">
+          <a class="pill primary" href="#skills">
+            <span data-i18n="heroCtaPrimary">تصفح المهارات المجانية</span>
+            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="pill ghost" href="#install" data-i18n="heroCtaSecondary">طريقة التثبيت</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><strong>4+1</strong><span data-i18n="statPacks">مهارات + حزمة برومبتات</span></div>
+          <div class="stat-item"><strong dir="ltr">60 fps</strong><span data-i18n="statFps">سلاسة قياسية</span></div>
+          <div class="stat-item"><strong dir="ltr">$0</strong><span data-i18n="statFree">مجاني بالكامل</span></div>
+        </div>
+      </div>
+
+      <div class="showcase" aria-label="معاينة المهارات" data-i18n-label="showcaseLabel">
+        <div class="cels" id="frames"></div>
+        <div class="stack-caption">
+          <p id="frame-caption" aria-live="polite"></p>
+          <div class="stack-controls">
+            <button id="hero-prev" type="button" data-i18n-label="prevFrame" aria-label="السابق">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button id="hero-next" type="button" data-i18n-label="nextFrame" aria-label="التالي">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="free-box">
+          <div class="free-box-info">
+            <h2 data-i18n="freeBoxTitle">كل المهارات مجانية ومباشرة</h2>
+            <p class="free-box-price"><strong dir="ltr">FREE</strong> <span data-i18n="freeBoxSub">بدون اشتراك او دفع • تحديثات مستمرة</span></p>
+          </div>
+          <a class="pill primary" href="#skills" data-i18n="freeBoxBtn">حمل الحين</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DARK-BLUE FEATURES BAND -->
+    <section id="features" class="section" aria-labelledby="features-title">
+      <div class="shell">
+        <div class="hub-band">
+          <div class="hub-head">
+            <h2 id="features-title" data-i18n="hubTitle">ليش تستخدم<br>مهارات اطلس ⁦AI⁩؟</h2>
+            <p data-i18n="hubSub">كل مهارة مبنية عشان تختصر عليك ساعات من الشغل اليدوي وتطلع نتيجة ثابتة وجاهزة للنشر.</p>
+            <div class="hub-points">
+              <h3 data-i18n="hubHowTitle">كيف تبدا في 3 خطوات</h3>
+              <ol>
+                <li data-i18n="hubStep1">حمل ملف المهارة (ZIP) وفك الضغط داخل مجلد المهارات.</li>
+                <li data-i18n="hubStep2">افتح Antigravity او Claude Code واطلب منه تطبيق المهارة.</li>
+                <li data-i18n="hubStep3">عطيه فكرتك او صوتك واستلم الفيديو جاهز على 60 فريم.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="hub-sheet">
+            <table class="spec-table">
+              <caption class="sr" data-i18n="hubCaption">مميزات مكتبة اطلس AI</caption>
+              <tbody>
+                <tr class="scene"><th colspan="2" scope="rowgroup" data-i18n="tblGrp1">جودة الانتاج</th></tr>
+                <tr><th scope="row" data-i18n="tblRow1">فيديو 16:9 و 9:16 جاهز</th><td class="note" dir="ltr">1920x1080 / 1080x1920</td></tr>
+                <tr><th scope="row" data-i18n="tblRow2">معدل اطارات سلس</th><td class="note" dir="ltr">60 fps</td></tr>
+                <tr><th scope="row" data-i18n="tblRow3">موازنة صوت احترافية</th><td class="note" dir="ltr">-14.0 LUFS</td></tr>
+                <tr class="scene"><th colspan="2" scope="rowgroup" data-i18n="tblGrp2">الهوية واللغة</th></tr>
+                <tr><th scope="row" data-i18n="tblRow4">عربي واضح بدون تشكيل</th><td class="note" data-i18n="tblNote4">قراءة سريعة ومرتبة</td></tr>
+                <tr><th scope="row" data-i18n="tblRow5">مزامنة تلقائية مع الصوت</th><td class="note" data-i18n="tblNote5">كلمة بكلمة</td></tr>
+                <tr class="scene"><th colspan="2" scope="rowgroup" data-i18n="tblGrp3">الوصول والمجتمع</th></tr>
+                <tr><th scope="row" data-i18n="tblRow6">تحكم سهل واضافة مهارات</th><td class="note" data-i18n="tblNote6">ملف واحد قابل للتعديل</td></tr>
+                <tr><th scope="row" data-i18n="tblRow7">طلب افكار ومهارات جديدة</th><td class="note" data-i18n="tblNote7">مجانا للجميع</td></tr>
+              </tbody>
+            </table>
+            <div class="sheet-close">
+              <p data-i18n="hubFootNote">عندك فكرة لمهارة جديدة؟ راسلنا وبنحاول نبنيها ونرفعها هنا مجانا.</p>
+              <a class="pill light" href="#request" data-i18n="hubFootBtn">اطلب مهارة جديدة</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS LIBRARY -->
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="shell">
+        <div class="section-title">
+          <h2 id="skills-title" data-i18n="skillsTitle">المهارات المجانية</h2>
+          <p data-i18n="skillsSub">شاهد مثال كل مهارة، تحقق من المتطلبات، وحمل الملف مباشرة بصيغة ZIP.</p>
+        </div>
+
+        <div class="toolbar">
+          <div class="filters" id="filter-pills" role="group" aria-label="تصنيف المهارات" data-i18n-label="filterLabel"></div>
+          <div class="search-wrap">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="skill-search" class="search-input" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="ابحث عن مهارة..." autocomplete="off">
+          </div>
+        </div>
+
+        <div id="skills-grid" class="skill-grid"></div>
+        <div id="prompts-banner"></div>
+
+        <!-- YOUTUBE TUTORIALS -->
+        <div id="tutorials" class="sub-heading">
+          <h3 data-i18n="tutorialsTitle">شروحات الفيديو</h3>
+          <a class="tab-btn" data-social="youtube" href="https://www.youtube.com/@AtlasAI_AR" target="_blank" rel="noopener" data-i18n="tutorialsMore">كل الفيديوهات على يوتيوب</a>
+        </div>
+        <div id="tutorials-grid" class="tut-grid"></div>
+
+        <!-- FREE REQUEST / COMMUNITY -->
+        <div id="request" class="request-strip">
+          <div>
+            <h3 data-i18n="reqTitle">تبي مهارة جديدة او فكرة لشرح قادم؟</h3>
+            <p data-i18n="reqSub">اكتب لنا الفكرة على يوتيوب او تواصل معنا على انستقرام وتيليجرام — المكتبة تتجدد باستمرار وكل الاضافات مجانية.</p>
+          </div>
+          <div class="social-actions">
+            <a class="pill primary" data-social="youtube" href="https://www.youtube.com/@AtlasAI_AR" target="_blank" rel="noopener" data-i18n="btnYoutube">يوتيوب</a>
+            <a class="pill ghost" data-social="instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" data-i18n="btnInstagram">انستقرام</a>
+            <a class="pill ghost" data-social="telegram" href="https://t.me/" target="_blank" rel="noopener" data-i18n="btnTelegram">تيليجرام</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE INSTALL GUIDE -->
+    <section id="install" class="section" aria-labelledby="install-title">
+      <div class="shell">
+        <div class="section-title">
+          <h2 id="install-title" data-i18n="installTitle">ثبت المهارة فدقايق</h2>
+          <p data-i18n="installSub">اختر الاداة اللي تشتغل عليها وانسخ المسار والامر مباشرة.</p>
+        </div>
+
+        <div class="install-tabs" role="tablist" aria-label="اختر المنصة">
+          <button type="button" class="install-tab is-active" data-platform="antigravity" role="tab">Antigravity</button>
+          <button type="button" class="install-tab" data-platform="claude" role="tab">Claude Code</button>
+        </div>
+
+        <ol class="steps">
+          <li>
+            <div class="step-num">1</div>
+            <strong data-i18n="step1Title">حمل وفك الضغط</strong>
+            <span data-i18n="step1Desc">فك ضغط ملف ZIP وحط المجلد داخل مسار المهارات:</span>
+            <div class="copy-row">
+              <code id="install-path" dir="ltr">~/.gemini/config/plugins/</code>
+              <button type="button" class="copy-btn" data-copy-target="install-path">
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></svg>
+                <span data-i18n="copy">نسخ</span>
+              </button>
+            </div>
+          </li>
+          <li>
+            <div class="step-num">2</div>
+            <strong data-i18n="step2Title">فعل المهارة</strong>
+            <span id="install-step2">اعد تشغيل Antigravity او افتح محادثة جديدة عشان تظهر المهارة تلقائيا.</span>
+          </li>
+          <li>
+            <div class="step-num">3</div>
+            <strong data-i18n="step3Title">اطلب الفيديو مباشرة</strong>
+            <span data-i18n="step3Desc">انسخ هذا المثال وغير الموضوع بفكرتك:</span>
+            <div class="copy-row is-wrap">
+              <code id="install-prompt" dir="auto">استخدم مهارة montage-style-cloner وحلل ستايل هذا الفيديو لفيديو 16:9 بالوان باردة</code>
+              <button type="button" class="copy-btn" data-copy-target="install-prompt">
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></svg>
+                <span data-i18n="copy">نسخ</span>
+              </button>
+            </div>
+          </li>
+        </ol>
+        <p class="sr" id="copy-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-in">
+      <a class="brand-link" href="#top" aria-label="Atlas AI">
+        <img class="brand-logo" src="assets/logo-a.png" width="32" height="32" alt="">
+        <span class="wordmark" dir="ltr">ATLAS<span class="wm-ai">AI</span></span>
+      </a>
+      <span data-i18n="footerNote">© 2026 اطلس AI — جميع المهارات مجانية لفيديوهاتك. شارك رابط الصفحة ليستفيد الجميع.</span>
+      <div class="footer-links">
+        <a data-social="youtube" href="https://www.youtube.com/@AtlasAI_AR" target="_blank" rel="noopener" data-i18n="btnYoutube">يوتيوب</a>
+        <a data-social="instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" data-i18n="btnInstagram">انستقرام</a>
+        <a data-social="telegram" href="https://t.me/" target="_blank" rel="noopener" data-i18n="btnTelegram">تيليجرام</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="demo-dialog" class="demo-dialog" aria-labelledby="demo-title">
+    <div class="demo-header">
+      <h2 id="demo-title"></h2>
+      <form method="dialog">
+        <button class="demo-close" data-i18n="close" autofocus>اغلاق</button>
+      </form>
+    </div>
+    <div id="demo-body" class="demo-body"></div>
+  </dialog>
+</body>
+</html>
