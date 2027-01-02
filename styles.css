@@ -488,7 +488,7 @@ section[id], article[id] { scroll-margin-top: 5.5rem; }
   font-weight: 600;
 }
 
-/* Tactile hero showcase stack (inspired by Maven's fanned card stack) */
+/* Tactile hero showcase stack */
 .showcase {
   min-width: 0;
   padding: clamp(0.9rem, 1.8vw, 1.35rem);
@@ -590,7 +590,7 @@ section[id], article[id] { scroll-margin-top: 5.5rem; }
   border-color: var(--border-strong);
 }
 
-/* Featured 100% Free Pack box (replaces Maven paid card!) */
+/* Featured 100% Free Pack box */
 .free-box {
   margin-top: 0.45rem;
   padding: 1.15rem 1.25rem;
@@ -652,7 +652,7 @@ section[id], article[id] { scroll-margin-top: 5.5rem; }
   font-size: 1rem;
 }
 
-/* ==================== DARK-BLUE HUB BAND (replaces Maven burgundy Pro band) ==================== */
+/* ==================== DARK-BLUE HUB BAND ==================== */
 
 .hub-band {
   border-radius: var(--radius-xl);
