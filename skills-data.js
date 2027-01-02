@@ -219,15 +219,15 @@ window.ATLAS_SITE = {
       aspect: "vertical",
       formatLabel: "9:16 · Maps",
       categories: ["shorts", "maps"],
-      poster: "media/demo-vertical-ar.jpg",
-      demoVideo: "media/demo-vertical-ar.mp4",
+      poster: "media/demo-maven-map-gibraltar.jpg",
+      demoVideo: "media/demo-maven-map-gibraltar.mp4",
       title: {
         ar: "مهارة ماڤن ماب (Maven Map)",
         en: "Maven Map (Official Link)",
       },
       meta: {
-        ar: 'خرائط حقيقية بالاقمار الصناعية • تطوير ماڤن (Maven)',
-        en: "Real satellite map videos • Created by Maven",
+        ar: 'مثال فعلي: مضيق جبل طارق (48 ثانية) • تطوير ماڤن (Maven)',
+        en: "Real demo: Strait of Gibraltar (48s) • Created by Maven",
       },
       desc: {
         ar: 'المهارة المشروحة في الفيديو الاول: تحويل السكربت الى فيديو خرائط عمودي <bdi dir="ltr">9:16</bdi> بصور اقمار صناعية حقيقية، حدود دولية دقيقة، انهار، ومزامنة مع الصوت. احتراما لطلب صانع المهارة بعدم اعادة رفع الملفات، يفتح زر التحميل صفحة ماڤن الرسمية مباشرة (<bdi dir="ltr">Maven Map v2</bdi> و <bdi dir="ltr">v1</bdi>).',
