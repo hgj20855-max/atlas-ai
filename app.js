@@ -7,6 +7,7 @@
 
   const ICONS = {
     download: '<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3-3 3 3 3-3M3 11v3h10v-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    external: '<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 3.5H3.8A1.3 1.3 0 0 0 2.5 4.8v7.4a1.3 1.3 0 0 0 1.3 1.3h7.4a1.3 1.3 0 0 0 1.3-1.3V9.5M9.5 2.5h4v4M13.5 2.5 7 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     play: '<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>',
     copy: '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></svg>',
     check: '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 12.5l4.2 4.2L18.5 8"/></svg>',
@@ -203,10 +204,17 @@
                 <summary>${t(data.ui.requirements)}</summary>
                 <ul class="needs" dir="ltr">${reqList}</ul>
               </details>
-              <a class="pill dark download" href="${s.downloadUrl}" download>
-                <span class="dl-left">${ICONS.download}<span>${t(data.ui.downloadFree)}</span></span>
-                <span class="dl-size" dir="ltr">ZIP · ${s.sizeLabel}</span>
-              </a>
+              ${
+                s.externalUrl
+                  ? `<a class="pill dark download" href="${s.externalUrl}" target="_blank" rel="noopener">
+                      <span class="dl-left">${ICONS.external}<span>${t(data.ui.openSource)}</span></span>
+                      <span class="dl-size" dir="ltr">${s.sourceLabel || "Official"}</span>
+                     </a>`
+                  : `<a class="pill dark download" href="${s.downloadUrl}" download>
+                      <span class="dl-left">${ICONS.download}<span>${t(data.ui.downloadFree)}</span></span>
+                      <span class="dl-size" dir="ltr">ZIP · ${s.sizeLabel}</span>
+                     </a>`
+              }
             </div>
           </article>`;
         })

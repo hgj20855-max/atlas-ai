@@ -96,8 +96,8 @@ window.ATLAS_SITE = {
 
     skillsTitle: { ar: "المهارات المجانية", en: "Free Skills" },
     skillsSub: {
-      ar: "شاهد مثال كل مهارة، تحقق من المتطلبات، وحمل الملف مباشرة بصيغة ZIP.",
-      en: "Preview each skill in action, check requirements, and grab the direct ZIP download.",
+      ar: "شاهد مثال كل مهارة، تحقق من المتطلبات، وحملها مجانا من رابطها المباشر او الرسمي.",
+      en: "Preview each skill, check requirements, and get it free from its direct or official link.",
     },
     filterLabel: { ar: "تصنيف المهارات", en: "Filter skills by category" },
     searchPlaceholder: { ar: "ابحث عن مهارة...", en: "Search skills..." },
@@ -110,6 +110,7 @@ window.ATLAS_SITE = {
     playTutorial: { ar: "شغل الشرح", en: "Play tutorial" },
     requirements: { ar: "المتطلبات", en: "Requirements" },
     downloadFree: { ar: "حمل مجانا", en: "Download free" },
+    openSource: { ar: "تحميل من المصدر الرسمي", en: "Get from official site" },
 
     tutorialsTitle: { ar: "شروحات الفيديو", en: "Video Tutorials" },
     tutorialsMore: { ar: "كل الفيديوهات على يوتيوب", en: "More on YouTube" },
@@ -152,12 +153,12 @@ window.ATLAS_SITE = {
       en: "Copy this example prompt and swap in your own topic:",
     },
     promptAg: {
-      ar: "استخدم مهارة arabic-vertical-video لتحويل صوتي لفيديو خرائط 9:16 بدقة 60 فريم بدون تشكيل",
-      en: "Use arabic-vertical-video to turn my voiceover into a 9:16 60 fps map Short without diacritics",
+      ar: "استخدم مهارة maven-map وصمم فيديو خرائط عمودي 9:16 بدقة 60 فريم بصور اقمار صناعية حقيقية",
+      en: "Use maven-map to build a 9:16 60 fps satellite map video synced to my script",
     },
     promptClaude: {
-      ar: "استخدم arabic-vertical-video لتحويل صوتي لفيديو 9:16 بدقة 60 فريم بدون تشكيل",
-      en: "Use arabic-vertical-video to turn my voiceover into a 9:16 60 fps Short without diacritics",
+      ar: "استخدم مهارة maven-map وصمم فيديو خرائط عمودي 9:16 بدقة 60 فريم بصور اقمار صناعية حقيقية",
+      en: "Use maven-map to build a 9:16 60 fps satellite map video synced to my script",
     },
     copy: { ar: "نسخ", en: "Copy" },
     copied: { ar: "تم النسخ", en: "Copied" },
@@ -213,7 +214,7 @@ window.ATLAS_SITE = {
 
   skills: [
     {
-      id: "arabic-vertical-video",
+      id: "maven-map",
       isNew: true,
       aspect: "vertical",
       formatLabel: "9:16 · Maps",
@@ -221,20 +222,20 @@ window.ATLAS_SITE = {
       poster: "media/demo-vertical-ar.jpg",
       demoVideo: "media/demo-vertical-ar.mp4",
       title: {
-        ar: "مهارة اطلس AI للخرائط (9:16)",
-        en: "Atlas AI Map & Vertical Video",
+        ar: "مهارة ماڤن ماب (Maven Map)",
+        en: "Maven Map (Official Link)",
       },
       meta: {
-        ar: 'فيديوهات خرائط ومقاطع عربية عمودية • موازنة <bdi dir="ltr">-14 LUFS</bdi>',
-        en: "Arabic map & vertical Shorts workflow • -14 LUFS master",
+        ar: 'خرائط حقيقية بالاقمار الصناعية • تطوير ماڤن (Maven)',
+        en: "Real satellite map videos • Created by Maven",
       },
       desc: {
-        ar: 'المهارة المشروحة في الفيديو الاول: مسار كامل لانتاج فيديوهات خرائط ومقاطع <bdi dir="ltr">9:16</bdi> بدقة <bdi dir="ltr">1080x1920</bdi> ومعدل <bdi dir="ltr">60 fps</bdi> مع مزامنة صوتك الشخصي كلمة بكلمة وصفر تشكيل على الشاشة (تدعم Remotion او Maven Map).',
-        en: "Featured in Video #1: end-to-end 9:16 1080x1920 60 fps Arabic map & vertical video workflow with word-by-word voiceover sync and zero diacritics (supports Remotion or Maven Map).",
+        ar: 'المهارة المشروحة في الفيديو الاول: تحويل السكربت الى فيديو خرائط عمودي <bdi dir="ltr">9:16</bdi> بصور اقمار صناعية حقيقية، حدود دولية دقيقة، انهار، ومزامنة مع الصوت. احتراما لطلب صانع المهارة بعدم اعادة رفع الملفات، يفتح زر التحميل صفحة ماڤن الرسمية مباشرة (<bdi dir="ltr">Maven Map v2</bdi> و <bdi dir="ltr">v1</bdi>).',
+        en: "Featured in Video #1: turn scripts into 9:16 satellite map videos with accurate borders, rivers, and voice sync. Respecting Maven's request not to re-upload files, the button links directly to Maven's official download page.",
       },
-      reqs: ["Antigravity / Claude Code", "Node.js + Remotion", "Python + faster-whisper", "FFmpeg"],
-      downloadUrl: "downloads/arabic-vertical-video-v1.0.0.zip",
-      sizeLabel: "4 KB",
+      reqs: ["Antigravity / Claude Code", "Node.js 20+", "Python + FFmpeg", "Source: dagreatmeevo-svg.github.io/maven"],
+      externalUrl: "https://dagreatmeevo-svg.github.io/maven/#skill-map-v2",
+      sourceLabel: "Maven · v2",
     },
   ],
 
