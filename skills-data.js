@@ -153,12 +153,12 @@ window.ATLAS_SITE = {
       en: "Copy this example prompt and swap in your own topic:",
     },
     promptAg: {
-      ar: "استخدم مهارة maven-map وصمم فيديو خرائط عمودي 9:16 بدقة 60 فريم بصور اقمار صناعية حقيقية",
-      en: "Use maven-map to build a 9:16 60 fps satellite map video synced to my script",
+      ar: "استخدم مهارة arabic-vertical-video لتحويل صوتي لفيديو خرائط 9:16 بدقة 60 فريم بدون تشكيل",
+      en: "Use arabic-vertical-video to turn my voiceover into a 9:16 60 fps map Short without diacritics",
     },
     promptClaude: {
-      ar: "استخدم مهارة maven-map وصمم فيديو خرائط عمودي 9:16 بدقة 60 فريم بصور اقمار صناعية حقيقية",
-      en: "Use maven-map to build a 9:16 60 fps satellite map video synced to my script",
+      ar: "استخدم مهارة arabic-vertical-video لتحويل صوتي لفيديو خرائط 9:16 بدقة 60 فريم بدون تشكيل",
+      en: "Use arabic-vertical-video to turn my voiceover into a 9:16 60 fps map Short without diacritics",
     },
     copy: { ar: "نسخ", en: "Copy" },
     copied: { ar: "تم النسخ", en: "Copied" },
@@ -214,7 +214,7 @@ window.ATLAS_SITE = {
 
   skills: [
     {
-      id: "maven-map",
+      id: "arabic-vertical-video",
       isNew: true,
       aspect: "vertical",
       formatLabel: "9:16 · Maps",
@@ -222,20 +222,20 @@ window.ATLAS_SITE = {
       poster: "media/demo-maven-map-gibraltar.jpg",
       demoVideo: "media/demo-maven-map-gibraltar.mp4",
       title: {
-        ar: "مهارة ماڤن ماب (Maven Map)",
-        en: "Maven Map (Official Link)",
+        ar: "مهارة اطلس AI للخرائط والفيديو العمودي (9:16)",
+        en: "Atlas AI Map & Arabic Vertical Video",
       },
       meta: {
-        ar: 'مثال فعلي: مضيق جبل طارق (48 ثانية) • تطوير ماڤن (Maven)',
-        en: "Real demo: Strait of Gibraltar (48s) • Created by Maven",
+        ar: 'مثال فعلي: مضيق جبل طارق (48 ثانية) • تحميل مباشر بصيغة ZIP',
+        en: "Real demo: Strait of Gibraltar (48s) • Direct ZIP download",
       },
       desc: {
-        ar: 'المهارة المشروحة في الفيديو الاول: تحويل السكربت الى فيديو خرائط عمودي <bdi dir="ltr">9:16</bdi> بصور اقمار صناعية حقيقية، حدود دولية دقيقة، انهار، ومزامنة مع الصوت. احتراما لطلب صانع المهارة بعدم اعادة رفع الملفات، يفتح زر التحميل صفحة ماڤن الرسمية مباشرة (<bdi dir="ltr">Maven Map v2</bdi> و <bdi dir="ltr">v1</bdi>).',
-        en: "Featured in Video #1: turn scripts into 9:16 satellite map videos with accurate borders, rivers, and voice sync. Respecting Maven's request not to re-upload files, the button links directly to Maven's official download page.",
+        ar: 'مهارتك الخاصة الجاهزة للتحميل مباشرة من موقعك: مسار كامل لانتاج فيديوهات خرائط ومقاطع <bdi dir="ltr">9:16</bdi> بدقة <bdi dir="ltr">1080x1920</bdi> ومعدل <bdi dir="ltr">60 fps</bdi> مع مزامنة صوتك كلمة بكلمة، موازنة <bdi dir="ltr">-14 LUFS</bdi>، وصفر تشكيل على الشاشة (تدعم Remotion او Maven Map).',
+        en: "Your custom skill with direct ZIP download right on your site: full 9:16 1080x1920 60 fps Arabic map & vertical video workflow with word-by-word voice sync, -14 LUFS mastering, and zero diacritics (supports Remotion or Maven Map).",
       },
-      reqs: ["Antigravity / Claude Code", "Node.js 20+", "Python + FFmpeg", "Source: dagreatmeevo-svg.github.io/maven"],
-      externalUrl: "https://dagreatmeevo-svg.github.io/maven/#skill-map-v2",
-      sourceLabel: "Maven · v2",
+      reqs: ["Antigravity / Claude Code", "Node.js + Remotion", "Python + faster-whisper", "FFmpeg"],
+      downloadUrl: "downloads/arabic-vertical-video-v1.0.0.zip",
+      sizeLabel: "4 KB",
     },
   ],
 
