@@ -230,7 +230,7 @@ window.ATLAS_SITE = {
         en: "Real demo: Strait of Gibraltar (48s) • Direct ZIP download",
       },
       desc: {
-        ar: 'مهارتك الخاصة الجاهزة للتحميل مباشرة من موقعك: مسار كامل لانتاج فيديوهات خرائط ومقاطع <bdi dir="ltr">9:16</bdi> بدقة <bdi dir="ltr">1080x1920</bdi> ومعدل <bdi dir="ltr">60 fps</bdi> مع مزامنة صوتك كلمة بكلمة، موازنة <bdi dir="ltr">-14 LUFS</bdi>، وصفر تشكيل على الشاشة (تدعم Remotion او Maven Map).',
+        ar: 'مهارتك الخاصة الجاهزة للتحميل مباشرة من موقعك: مسار كامل لانتاج فيديوهات خرائط ومقاطع <bdi dir="ltr">9:16</bdi> بدقة <bdi dir="ltr">1080x1920</bdi> ومعدل <bdi dir="ltr">60 fps</bdi> مع مزامنة صوتك كلمة بكلمة، موازنة <bdi dir="ltr">-14 LUFS</bdi>، وصفر تشكيل على الشاشة (تدعم <bdi dir="ltr">Remotion</bdi> او <bdi dir="ltr">Maven Map</bdi>).',
         en: "Your custom skill with direct ZIP download right on your site: full 9:16 1080x1920 60 fps Arabic map & vertical video workflow with word-by-word voice sync, -14 LUFS mastering, and zero diacritics (supports Remotion or Maven Map).",
       },
       reqs: ["Antigravity / Claude Code", "Node.js + Remotion", "Python + faster-whisper", "FFmpeg"],
